@@ -5,16 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mostly Birds</title>
 <meta name="description" content="Mostly birds, the rest is code.">
-<meta http-equiv="refresh" content="0; url=https://github.com/mostlybirds">
+<meta name="theme-color" content="#2f62b0">
 <link rel="icon" href="/icon.svg">
 <style>
-body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; background: #fff0b8; color: #2f62b0; font: 700 1.25rem Arial, sans-serif; }
-img { width: 14rem; margin: auto; }
-a { color: inherit; }
+:root { --butter: #fff0b8; --ink: #2f62b0; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--butter); color: var(--ink); font-family: Arial, Helvetica, sans-serif; text-align: center; }
+main { flex: 1; display: grid; place-content: center; justify-items: center; gap: .75rem; padding: 2rem 1.25rem; }
+img { width: min(20rem, 70vw); }
+h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 4rem); line-height: 1; text-transform: uppercase; }
+p { margin: 0; font-size: 1.125rem; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1rem; }
+nav a { padding: .75rem 1.25rem; border: 3px solid var(--ink); border-radius: .5rem; color: var(--ink); font-weight: 700; text-decoration: none; }
+nav a:first-child, nav a:hover { background: var(--ink); color: var(--butter); }
+nav a:first-child:hover { background: var(--butter); color: var(--ink); }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+footer { position: relative; padding: 3rem 1rem 1.5rem; background: var(--ink); color: var(--butter); font-weight: 700; letter-spacing: .05em; }
+/* Tablespoon marks, like a stick of butter */
+footer::before { content: ""; position: absolute; inset: 0 0 auto; height: 1.5rem; background: repeating-linear-gradient(90deg, var(--butter) 0 4px, transparent 4px 5rem) center top / 100% 1.5rem no-repeat, repeating-linear-gradient(90deg, transparent 0 2.5rem, var(--butter) 2.5rem calc(2.5rem + 4px), transparent calc(2.5rem + 4px) 5rem) center top / 100% .875rem no-repeat; }
 </style>
 </head>
 <body>
-<img src="/icon.svg" alt="">
-<p><a href="https://github.com/mostlybirds">Mostly Birds is on GitHub</a></p>
+<main>
+<img src="/icon.svg" alt="A round pigeon with curly brackets for wings">
+<h1>Mostly Birds</h1>
+<p>Mostly birds, the rest is code.</p>
+<nav aria-label="Links">
+<a href="https://github.com/mostlybirds">See it on GitHub</a>
+<a href="/chickadee/">Meet Chickadee</a>
+</nav>
+</main>
+<footer>NET WT. 5 OZ</footer>
 </body>
 </html>
