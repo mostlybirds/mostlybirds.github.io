@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mostly Birds card</title>
-<meta name="description" content="Save the Mostly Birds card.">
-<meta name="theme-color" content="#2f62b0">
+<title>Mostly Birds</title>
+<!-- The card moved to the home page. Wallet cards already saved still link here. -->
+<meta http-equiv="refresh" content="0; url=/">
+<link rel="canonical" href="https://mostlybirds.dev/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mostlybirds.dev/card/">
+<meta property="og:url" content="https://mostlybirds.dev/">
 <meta property="og:title" content="Mostly Birds">
 <meta property="og:description" content="Mostly birds, the rest is code.">
 <meta property="og:image" content="https://mostlybirds.dev/preview.png">
@@ -15,77 +15,8 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="A round pigeon with curly brackets for wings, next to the name Mostly Birds">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/icon.svg">
-<style>
-:root { --butter: #fff0b8; --ink: #2f62b0; --spoon: min(5rem, 20vw); }
-* { box-sizing: border-box; }
-body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--butter); color: var(--ink); font-family: Arial, Helvetica, sans-serif; text-align: center; }
-main { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 1.5rem 1.25rem .75rem; }
-.lockup { margin: auto 0; display: flex; flex-direction: column; align-items: center; }
-h1 { margin: 0; line-height: .95; text-transform: uppercase; }
-h1 span { display: block; }
-/* The indent balances the letter spacing after the last letter. */
-h1 span:first-child { font-size: clamp(1.4rem, 7vw, 2rem); letter-spacing: .35em; text-indent: .35em; }
-h1 span:last-child { font-size: clamp(4.5rem, 25vw, 7rem); }
-p { margin: 0; font-size: 1.125rem; }
-.tagline { font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
-.lockup img { display: block; width: 8rem; margin-top: .75rem; }
-#wallet img { display: block; height: 3rem; }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-[hidden] { display: none !important; }
-/* As on the banner: the tablespoon ruler runs along the top of a blue band. */
-footer { background: var(--ink); color: var(--butter); font-weight: 700; letter-spacing: .05em; padding-bottom: 1.25rem; }
-.ruler { display: flex; justify-content: center; overflow: hidden; padding-top: 1.45rem; font-size: .62rem; background: linear-gradient(90deg, transparent calc(var(--spoon) / 2 - 2px), var(--butter) 0 calc(var(--spoon) / 2 + 2px), transparent 0) center top / var(--spoon) 1.25rem repeat-x, linear-gradient(90deg, var(--butter) 0 2px, transparent 0 calc(100% - 2px), var(--butter) 0) center top / var(--spoon) .7rem repeat-x; }
-.ruler span { flex: none; width: var(--spoon); }
-@media (max-width: 35rem) { .ruler span:nth-child(n+6) { display: none; } }
-nav { display: flex; width: min(100% - 1.5rem, 22rem); margin: 1.1rem auto .9rem; }
-nav a, nav button { display: flex; flex: 1; min-width: 0; flex-direction: column; align-items: center; gap: .35rem; padding: .5rem 0; border: 0; border-radius: .5rem; background: none; color: var(--butter); font: 700 .68rem Arial, Helvetica, sans-serif; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; cursor: pointer; }
-nav svg { width: 1.75rem; height: 1.75rem; fill: currentColor; }
-nav a:hover, nav button:hover { background: var(--butter); color: var(--ink); }
-nav a:focus-visible, nav button:focus-visible { outline-color: var(--butter); outline-offset: 0; }
-.weight { font-size: .75rem; }
-</style>
 </head>
 <body>
-<main>
-<div class="lockup">
-<h1><span>Mostly</span> <span>Birds</span></h1>
-<p class="tagline">The rest is code.</p>
-<a href="/"><img src="/icon.svg" alt="Mostly Birds home: a round pigeon with curly brackets for wings"></a>
-</div>
-<a id="wallet" href="mostlybirds.pkpass" hidden><img loading="lazy" src="add-to-apple-wallet.svg" alt="Add to Apple Wallet"></a>
-<p id="elsewhere" hidden>To add this card to Wallet, open this page on your iPhone.</p>
-</main>
-<footer>
-<div class="ruler" aria-hidden="true"><span>1 TBSP</span><span>2 TBSP</span><span>3 TBSP</span><span>4 TBSP</span><span>5 TBSP</span><span>6 TBSP</span><span>7 TBSP</span></div>
-<nav aria-label="Links">
-<a href="https://github.com/mostlybirds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.04c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub</a>
-<a href="https://www.linkedin.com/in/joncripe/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.5 8.2V20h3.3V9.2H4.5Zm1.65-5.4a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM10 9.2V20h3.3v-5.6c0-1.5.6-2.4 1.9-2.4 1.2 0 1.6.9 1.6 2.4V20H20v-6.6c0-2.9-1.5-4.4-3.8-4.4-1.5 0-2.4.7-2.9 1.6V9.2H10Z"/></svg>LinkedIn</a>
-<a href="mostlybirds.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="5"/><path d="M2.5 22c0-5 4.3-8 9.5-8s9.5 3 9.5 8Z"/></svg>Contact</a>
-<button id="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 6.5 6.5 8 8l3-3v11h2V5l3 3 1.5-1.5ZM4 10v12h16V10h-5v2h3v8H6v-8h3v-2Z"/></svg><span aria-live="polite">Share</span></button>
-</nav>
-<div class="weight">NET WT. 5 OZ</div>
-</footer>
-<script>
-// The pass is signed by hand and Apple's badge is downloaded by hand, so only offer the pass once both are published.
-Promise.all(['mostlybirds.pkpass', 'add-to-apple-wallet.svg'].map((file) => fetch(file, { method: 'HEAD' }))).then((responses) => {
-  if (!responses.every((response) => response.ok)) return;
-  const apple = /iPhone|iPad|Macintosh/.test(navigator.userAgent);
-  document.getElementById(apple ? 'wallet' : 'elsewhere').hidden = false;
-});
-// Phones open their share sheet. Elsewhere the link is copied.
-document.getElementById('share').addEventListener('click', async (event) => {
-  const url = 'https://mostlybirds.dev/card/';
-  const label = event.currentTarget.querySelector('span');
-  if (navigator.share) {
-    // Closing the share sheet rejects, which needs no message.
-    await navigator.share({ title: 'Mostly Birds', url }).catch(() => {});
-  } else {
-    await navigator.clipboard.writeText(url);
-    label.textContent = 'Copied';
-    setTimeout(() => { label.textContent = 'Share'; }, 2000);
-  }
-});
-</script>
+<p><a href="/">Mostly Birds</a></p>
 </body>
 </html>
