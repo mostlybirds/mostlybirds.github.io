@@ -21,4 +21,6 @@ node _card/build.mjs
 
 This signs `card/mostlybirds.pkpass`. Commit that file to publish it.
 
-Edit the text in `pass.json`. After changing `icon.svg`, run `node _card/render.mjs` to redraw the images. The certificate expires, so renew it before signing a new version.
+Edit the text in `pass.json`. iOS 27 shows the `posterGeneric` style and `artwork.png`. Older versions show the store card.
+
+After changing the artwork, run `node _card/render.mjs` to redraw the images. The certificate expires, so renew it before signing a new version.
