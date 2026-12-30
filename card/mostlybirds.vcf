@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:Mostly Birds
+ORG:Mostly Birds
+X-ABShowAs:COMPANY
+EMAIL;TYPE=INTERNET:hello@mostlybirds.dev
+URL:https://mostlybirds.dev
+NOTE:Mostly birds\, the rest is code.
+END:VCARD

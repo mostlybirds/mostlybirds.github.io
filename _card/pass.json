@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "serialNumber": "mostlybirds-card",
+  "organizationName": "Mostly Birds",
+  "description": "Mostly Birds business card",
+  "logoText": "MOSTLY BIRDS",
+  "backgroundColor": "rgb(255, 240, 184)",
+  "foregroundColor": "rgb(47, 98, 176)",
+  "labelColor": "rgb(47, 98, 176)",
+  "barcodes": [
+    {
+      "format": "PKBarcodeFormatQR",
+      "message": "https://mostlybirds.dev/card/",
+      "messageEncoding": "iso-8859-1",
+      "altText": "MOSTLYBIRDS.DEV"
+    }
+  ],
+  "storeCard": {
+    "secondaryFields": [{ "key": "tagline", "label": "INGREDIENTS", "value": "Birds, code, more birds" }],
+    "auxiliaryFields": [{ "key": "serving", "label": "NOW SERVING", "value": "Chickadee" }],
+    "backFields": [
+      { "key": "site", "label": "Website", "value": "https://mostlybirds.dev" },
+      { "key": "email", "label": "Email", "value": "hello@mostlybirds.dev" },
+      { "key": "github", "label": "GitHub", "value": "https://github.com/mostlybirds" },
+      { "key": "chickadee", "label": "Chickadee: metrics for any public GitHub repo", "value": "https://mostlybirds.dev/chickadee/" },
+      { "key": "fine", "label": "Fine print", "value": "Mostly birds, the rest is code. May contain bugs. Net wt. 5 oz. Not rated for coconuts." }
+    ]
+  }
+}
