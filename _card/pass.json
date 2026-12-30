@@ -3,7 +3,6 @@
   "serialNumber": "mostlybirds-card",
   "organizationName": "Mostly Birds",
   "description": "Mostly Birds business card",
-  "logoText": "MOSTLY BIRDS",
   "backgroundColor": "rgb(255, 240, 184)",
   "foregroundColor": "rgb(47, 98, 176)",
   "labelColor": "rgb(47, 98, 176)",
@@ -15,15 +14,36 @@
       "altText": "MOSTLYBIRDS.DEV"
     }
   ],
-  "storeCard": {
-    "secondaryFields": [{ "key": "tagline", "label": "INGREDIENTS", "value": "Birds, code, more birds" }],
-    "auxiliaryFields": [{ "key": "serving", "label": "NOW SERVING", "value": "Chickadee" }],
+  "posterGeneric": {
+    "primaryFields": [
+      { "key": "by", "label": "Made by", "value": "Jon Cripe" },
+      { "key": "repos", "label": "GitHub", "value": "mostlybirds" }
+    ],
+    "footerFields": [
+      { "key": "contact", "value": "hello@mostlybirds.dev" }
+    ],
     "backFields": [
+      { "key": "maker", "label": "Made by", "value": "Jon Cripe" },
       { "key": "site", "label": "Website", "value": "https://mostlybirds.dev" },
       { "key": "email", "label": "Email", "value": "hello@mostlybirds.dev" },
       { "key": "github", "label": "GitHub", "value": "https://github.com/mostlybirds" },
-      { "key": "chickadee", "label": "Chickadee: metrics for any public GitHub repo", "value": "https://mostlybirds.dev/chickadee/" },
-      { "key": "fine", "label": "Fine print", "value": "Mostly birds, the rest is code. May contain bugs. Net wt. 5 oz. Not rated for coconuts." }
+      { "key": "fine", "label": "Fine print", "value": "Mostly birds, the rest is code. Net wt. 5 oz. Not rated for coconuts." }
+    ]
+  },
+  "storeCard": {
+    "secondaryFields": [
+      { "key": "by", "label": "MADE BY", "value": "Jon Cripe" }
+    ],
+    "auxiliaryFields": [
+      { "key": "weight", "label": "NET WT.", "value": "5 oz" },
+      { "key": "seeded", "label": "EXTRA", "value": "Seeded" }
+    ],
+    "backFields": [
+      { "key": "maker", "label": "Made by", "value": "Jon Cripe" },
+      { "key": "site", "label": "Website", "value": "https://mostlybirds.dev" },
+      { "key": "email", "label": "Email", "value": "hello@mostlybirds.dev" },
+      { "key": "github", "label": "GitHub", "value": "https://github.com/mostlybirds" },
+      { "key": "fine", "label": "Fine print", "value": "Mostly birds, the rest is code. Net wt. 5 oz. Not rated for coconuts." }
     ]
   }
 }
