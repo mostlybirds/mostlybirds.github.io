@@ -1,4 +1,4 @@
-// Draws the pass images with headless Edge. Run after changing ../icon.svg or this file.
+// Draws the pass images with headless Edge. Run after changing ../icon.svg or this file, and copy art changes to ../bird.svg.
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';

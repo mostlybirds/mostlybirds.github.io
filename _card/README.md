@@ -1,6 +1,6 @@
 # Wallet card
 
-The source for the card at [mostlybirds.dev/card](https://mostlybirds.dev/card/). GitHub Pages doesn't publish folders that start with `_`.
+The source for the card at [mostlybirds.dev](https://mostlybirds.dev/). GitHub Pages doesn't publish folders that start with `_`.
 
 ## First-time setup
 
