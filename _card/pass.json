@@ -24,7 +24,7 @@
     ],
     "backFields": [
       { "key": "maker", "label": "Made by", "value": "Jon Cripe" },
-      { "key": "site", "label": "Website", "value": "https://mostlybirds.dev" },
+      { "key": "site", "label": "Website", "value": "https://mostlybirds.dev/card/" },
       { "key": "email", "label": "Email", "value": "hello@mostlybirds.dev" },
       { "key": "github", "label": "GitHub", "value": "https://github.com/mostlybirds" },
       { "key": "fine", "label": "Fine print", "value": "Mostly birds, the rest is code. Net wt. 5 oz. Not rated for coconuts." }
@@ -40,7 +40,7 @@
     ],
     "backFields": [
       { "key": "maker", "label": "Made by", "value": "Jon Cripe" },
-      { "key": "site", "label": "Website", "value": "https://mostlybirds.dev" },
+      { "key": "site", "label": "Website", "value": "https://mostlybirds.dev/card/" },
       { "key": "email", "label": "Email", "value": "hello@mostlybirds.dev" },
       { "key": "github", "label": "GitHub", "value": "https://github.com/mostlybirds" },
       { "key": "fine", "label": "Fine print", "value": "Mostly birds, the rest is code. Net wt. 5 oz. Not rated for coconuts." }
