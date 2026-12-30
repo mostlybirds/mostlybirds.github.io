@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostly Birds card</title>
+<meta name="description" content="Save the Mostly Birds card.">
+<meta name="theme-color" content="#2f62b0">
+<link rel="icon" href="/icon.svg">
+<style>
+:root { --butter: #fff0b8; --ink: #2f62b0; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--butter); color: var(--ink); font-family: Arial, Helvetica, sans-serif; text-align: center; }
+main { flex: 1; display: grid; place-content: center; justify-items: center; gap: .75rem; padding: 2rem 1.25rem; }
+img { width: min(20rem, 70vw); }
+h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 4rem); line-height: 1; text-transform: uppercase; }
+p { margin: 0; font-size: 1.125rem; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1rem; }
+nav a { padding: .75rem 1.25rem; border: 3px solid var(--ink); border-radius: .5rem; color: var(--ink); font-weight: 700; text-decoration: none; }
+nav a:first-child, nav a:hover { background: var(--ink); color: var(--butter); }
+nav a:first-child:hover { background: var(--butter); color: var(--ink); }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+footer { position: relative; padding: 3rem 1rem 1.5rem; background: var(--ink); color: var(--butter); font-weight: 700; letter-spacing: .05em; }
+/* Tablespoon marks, like a stick of butter */
+footer::before { content: ""; position: absolute; inset: 0 0 auto; height: 1.5rem; background: repeating-linear-gradient(90deg, var(--butter) 0 4px, transparent 4px 5rem) center top / 100% 1.5rem no-repeat, repeating-linear-gradient(90deg, transparent 0 2.5rem, var(--butter) 2.5rem calc(2.5rem + 4px), transparent calc(2.5rem + 4px) 5rem) center top / 100% .875rem no-repeat; }
+[hidden] { display: none !important; }
+#wallet { padding: 0; border: 0; background: none; }
+#wallet img { display: block; width: auto; height: 3rem; }
+</style>
+</head>
+<body>
+<main>
+<img src="/icon.svg" alt="A round pigeon with curly brackets for wings">
+<h1>Mostly Birds</h1>
+<p>Mostly birds, the rest is code.</p>
+<nav aria-label="Save this card">
+<a id="wallet" href="mostlybirds.pkpass" hidden><img loading="lazy" src="add-to-apple-wallet.svg" alt="Add to Apple Wallet"></a>
+<a href="mostlybirds.vcf">Save contact</a>
+<a href="/">mostlybirds.dev</a>
+</nav>
+<p id="elsewhere" hidden>To add this card to Wallet, open this page on your iPhone.</p>
+</main>
+<footer>NET WT. 5 OZ</footer>
+<script>
+// The pass is signed by hand and Apple's badge is downloaded by hand, so only offer the pass once both are published.
+Promise.all(['mostlybirds.pkpass', 'add-to-apple-wallet.svg'].map((file) => fetch(file, { method: 'HEAD' }))).then((responses) => {
+  if (!responses.every((response) => response.ok)) return;
+  const apple = /iPhone|iPad|Macintosh/.test(navigator.userAgent);
+  document.getElementById(apple ? 'wallet' : 'elsewhere').hidden = false;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+*.vcf -text
+*.png binary
+*.pkpass binary
