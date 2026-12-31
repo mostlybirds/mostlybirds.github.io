@@ -45,16 +45,30 @@ const wordmark = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50">$
 // The title is part of the poster, so keep Wallet's logo slot empty.
 const blank = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"></svg>';
 
+// The same card as a picture, for the page's share button. It adds what Wallet draws: the QR code and the text fields.
+const field = (x, anchor, size, value) =>
+  `<text x="${x}" y="${size > 10 ? 414 : 394}" font-family="Arial" font-weight="700" font-size="${size}" text-anchor="${anchor}" fill="${blue}">${value}</text>`;
+const qr = readFileSync(join(here, 'qr.svg'), 'utf8');
+const picture = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 476">${nest(artwork, 0, 0, 358).replace('height="358"', 'height="448"')}
+<rect y="440" width="358" height="36" fill="${blue}"/>
+<rect x="113" y="204" width="132" height="152" rx="8" fill="${butter}" stroke="${blue}" stroke-width="3"/>${nest(qr, 124, 215, 110)}${text(179, 345, 9.5, 'MOSTLYBIRDS.DEV')}
+${field(24, 'start', 10, 'Made by')}${field(24, 'start', 17, 'Jon Cripe')}${field(334, 'end', 10, 'GitHub')}${field(334, 'end', 17, 'mostlybirds')}
+${text(179, 463, 14, 'hello@mostlybirds.dev', butter)}</svg>`;
+
 const images = [['icon', icon, 29, 29], ['logo', wordmark, 160, 50], ['strip', strip, 375, 144],
-  ['artwork', artwork, 358, 448], ['primaryLogo', blank, 30, 30]];
+  ['artwork', artwork, 358, 448], ['primaryLogo', blank, 30, 30], ['picture', picture, 358, 476]];
+// Name one image to redraw only that one.
+const [only] = process.argv.slice(2);
 const work = mkdtempSync(join(tmpdir(), 'render-'));
 try {
   for (const [name, svg, width, height] of images) {
-    for (const scale of [1, 2, 3]) {
+    if (only && name !== only) continue;
+    for (const scale of name === 'picture' ? [3] : [1, 2, 3]) {
       const page = join(work, 'page.html');
       const sized = svg.replace('<svg ', `<svg style="display:block;width:${width}px;height:${height}px" `);
       writeFileSync(page, `<!doctype html><body style="margin:0">${sized}`);
-      const file = join(here, 'images', `${name}${scale > 1 ? `@${scale}x` : ''}.png`);
+      const file = name === 'picture' ? join(here, '..', 'card', 'business-card.png')
+        : join(here, 'images', `${name}${scale > 1 ? `@${scale}x` : ''}.png`);
       execFileSync(edge, ['--headless', '--disable-gpu', '--hide-scrollbars', `--user-data-dir=${join(work, 'profile')}`,
         '--default-background-color=00000000', `--force-device-scale-factor=${scale}`,
         `--window-size=${width},${height}`, `--screenshot=${file}`, pathToFileURL(page).href], { stdio: 'ignore' });

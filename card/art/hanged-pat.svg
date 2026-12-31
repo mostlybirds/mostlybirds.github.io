@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<title>A shrike on a thorny branch, with a smiling pat of butter hanging upside down below</title>
+<path d="M4 66Q50 54 100 62T196 56" fill="none" stroke="#2f62b0" stroke-width="9" stroke-linecap="round"/>
+<path d="M19 58L24 38L29 58ZM43 62L48 80L53 62ZM145 64L150 82L155 64ZM169 56L174 36L179 56ZM13 66L18 80L23 66ZM179 60L184 74L189 60Z" fill="#2f62b0"/>
+<g transform="translate(66 -2) scale(1.55)">
+<path d="M22 32v7m-2 0h5M28 32v7m-2 0h5" fill="none" stroke="#2f62b0" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M16 21-2 30l2 4 18-5Z" fill="#2f62b0"/>
+<ellipse cx="25" cy="25" rx="13" ry="10" fill="#fff0b8" stroke="#2f62b0" stroke-width="1.6"/>
+<path d="M28 20c-6-5-15-1-20 9 7 3 17 2 20-3 1-2 1-4 0-6Z" fill="#2f62b0" stroke="#fff0b8" stroke-width="1"/>
+<circle cx="32" cy="13" r="9" fill="#fff0b8" stroke="#2f62b0" stroke-width="1.6"/>
+<path d="M23.500 13Q32 6.500 41 9.500V14.500Q32 17 23.500 13ZM40 9.500Q47 9 47 16.500 44 14.500 40 15Z" fill="#2f62b0"/>
+<circle cx="35.500" cy="11.700" r="1.300" fill="#fff0b8"/></g>
+<path d="M145.8 138.0L158.0 142.0L145.8 146.0ZM144.4 153.9L149.8 160.1L141.7 161.4ZM137.7 168.4L144.4 179.3L132.5 174.5ZM126.4 179.7L126.5 187.9L119.4 183.7ZM111.9 186.4L110.1 199.1L104.0 187.8ZM96.0 187.8L90.8 194.2L88.1 186.4ZM80.6 183.7L71.0 192.2L73.6 179.7ZM67.5 174.5L59.4 176.1L62.3 168.4ZM58.3 161.4L45.5 161.8L55.6 153.9ZM54.2 146.0L47.0 142.0L54.2 138.0ZM55.6 130.1L45.5 122.2L58.3 122.6ZM62.3 115.6L59.4 107.9L67.5 109.5ZM73.6 104.3L71.0 91.8L80.6 100.3ZM88.1 97.6L90.8 89.8L96.0 96.2ZM104.0 96.2L110.1 84.9L111.9 97.6ZM119.4 100.3L126.5 96.1L126.4 104.3ZM132.5 109.5L144.4 104.7L137.7 115.6ZM141.7 122.6L149.8 123.9L144.4 130.1Z" fill="#2f62b0"/>
+<path d="M100 62V104" stroke="#2f62b0" stroke-width="4"/>
+<g transform="rotate(180 100 141)">
+<path d="M66 120 78 108H140L128 120Z" fill="#fff0b8" stroke="#2f62b0" stroke-width="4" stroke-linejoin="round"/>
+<path d="M128 120 140 108V152L128 166Z" fill="#e8bf4a" stroke="#2f62b0" stroke-width="4" stroke-linejoin="round"/>
+<path d="M66 120H128V166H66Z" fill="#ffd65c" stroke="#2f62b0" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="85" cy="138" r="4" fill="#2f62b0"/><circle cx="109" cy="138" r="4" fill="#2f62b0"/><path d="M88 149q9 8 18 0" fill="none" stroke="#2f62b0" stroke-width="4" stroke-linecap="round"/>
+</g>
+<path d="M92 104q8 8 16 0" fill="none" stroke="#2f62b0" stroke-width="4" stroke-linecap="round"/>
+</svg>
