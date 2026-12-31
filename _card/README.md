@@ -1,6 +1,6 @@
 # Wallet card
 
-The source for the card at [mostlybirds.dev](https://mostlybirds.dev/). GitHub Pages doesn't publish folders that start with `_`.
+The source for the card at [mostlybirds.dev/card](https://mostlybirds.dev/card/). GitHub Pages doesn't publish folders that start with `_`.
 
 ## First-time setup
 
@@ -23,4 +23,4 @@ This signs `card/mostlybirds.pkpass`. Commit that file to publish it.
 
 Edit the text in `pass.json`. iOS 27 shows the `posterGeneric` style and `artwork.png`. Older versions show the store card.
 
-After changing the artwork, run `node _card/render.mjs` to redraw the images. The certificate expires, so renew it before signing a new version.
+After changing the artwork, run `node _card/render.mjs` to redraw the images. That includes `card/business-card.png`, the picture that the page shares. `node _card/render.mjs picture` redraws only that one. The certificate expires, so renew it before signing a new version.

@@ -2,21 +2,126 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Mostly Birds</title>
-<!-- The card moved to the home page. Wallet cards already saved still link here. -->
-<meta http-equiv="refresh" content="0; url=/">
-<link rel="canonical" href="https://mostlybirds.dev/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business card | Mostly Birds</title>
+<meta name="description" content="Jon Cripe’s business card.">
+<meta name="theme-color" content="#2f62b0">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mostlybirds.dev/">
-<meta property="og:title" content="Mostly Birds">
-<meta property="og:description" content="Mostly birds, the rest is code.">
-<meta property="og:image" content="https://mostlybirds.dev/preview.png">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="A round pigeon with curly brackets for wings, next to the name Mostly Birds">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://mostlybirds.dev/card/">
+<meta property="og:title" content="Business card | Mostly Birds">
+<meta property="og:description" content="Jon Cripe’s business card.">
+<meta property="og:image" content="https://mostlybirds.dev/card/business-card.png">
+<meta property="og:image:width" content="1074">
+<meta property="og:image:height" content="1428">
+<meta property="og:image:alt" content="Jon Cripe’s Mostly Birds business card, with a round pigeon and a QR code">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<p><a href="/">Mostly Birds</a></p>
+<main>
+<a class="home" href="/"><img src="/bird.svg" alt="">Mostly Birds</a>
+<h1 class="title">Pick a card</h1>
+<p id="hint">Tap the deck to draw a card.</p>
+<canvas id="smear" aria-hidden="true"></canvas>
+<div id="deck">
+<div id="tray" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<a class="card" href="/portfolio/" draggable="false" data-meaning="News is on its way. Write back.">
+<span class="turn">
+<span class="face front"><span class="number">XXII</span><img src="/card/art/pigeon.svg" alt="" draggable="false"><span class="plate">The Pigeon</span><span class="who">Jon Cripe<small>hello@mostlybirds.dev</small></span></span>
+<span class="face back"><img src="/bird.svg" alt="" draggable="false"></span>
+</span>
+</a>
+<a class="card" href="/portfolio/#chickadee" draggable="false" data-meaning="Good days come back around. Save some seeds.">
+<span class="turn">
+<span class="face front"><span class="number">X</span><img src="/card/art/wheel.svg" alt="" draggable="false"><span class="plate">The Wheel</span><span class="who">Chickadee</span></span>
+<span class="face back"><img src="/bird.svg" alt="" draggable="false"></span>
+</span>
+</a>
+<a class="card" href="/portfolio/#pebble" draggable="false" data-meaning="Something new is starting. It only has to be small.">
+<span class="turn">
+<span class="face front"><span class="number">I</span><img src="/card/art/ace-of-pebbles.svg" alt="" draggable="false"><span class="plate">Ace of Pebbles</span><span class="who">Pebble</span></span>
+<span class="face back"><img src="/bird.svg" alt="" draggable="false"></span>
+</span>
+</a>
+<a class="card" href="/portfolio/#shrike" draggable="false" data-meaning="Hang in there. Things look different upside down.">
+<span class="turn">
+<span class="face front"><span class="number">XII</span><img src="/card/art/hanged-pat.svg" alt="" draggable="false"><span class="plate">The Hanged Pat</span><span class="who">Shrike</span></span>
+<span class="face back"><img src="/bird.svg" alt="" draggable="false"></span>
+</span>
+</a>
+<a class="card" href="/portfolio/#steel-ledger" draggable="false" data-meaning="A big shake-up is coming. Keep your helmet on.">
+<span class="turn">
+<span class="face front"><span class="number">XVI</span><img src="/card/art/tower.svg" alt="" draggable="false"><span class="plate">The Tower</span><span class="who">Steel Ledger</span></span>
+<span class="face back"><img src="/bird.svg" alt="" draggable="false"></span>
+</span>
+</a>
+<button id="shuffle" type="button" hidden>Shuffle</button>
+<div id="shade"></div>
+<div id="reading" role="dialog" aria-modal="true" aria-describedby="meaning">
+<p id="meaning"></p>
+<div class="choices"><a id="project" class="pat wrapped" href="/portfolio/">See project</a><button id="close" class="pat" type="button">Close</button></div>
+</div>
+</div>
+<section class="save" aria-labelledby="save-title">
+<h2 id="save-title">Business card</h2>
+<div class="actions">
+<a class="square" href="mailto:hello@mostlybirds.dev" aria-label="Email Mostly Birds" title="Email Mostly Birds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18a2 2 0 0 1 1.8 1.1L12 12.6 1.2 5.1A2 2 0 0 1 3 4ZM1 7.4l11 7.6 11-7.6V18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2Z"/></svg></a>
+<a id="wallet" href="/card/mostlybirds.pkpass" hidden><svg viewBox="0 0 80 64" aria-hidden="true"><path class="trail" d="M10 5C30 3 48 9 47 20C46 29 31 29 32 19C33 8 58 8 52 34"/><path class="diver" d="M49 63C46 60 44 56 44 51C36 50 29 45 25 36C33 40 40 41 45 41L43 31L49 35L55 31L53 41C58 41 65 40 73 36C69 45 62 50 54 51C54 56 52 60 49 63Z"/></svg><img src="/card/add-to-apple-wallet.svg" alt="Add to Apple Wallet"></a>
+<button id="share" class="square" type="button" aria-label="Share this business card" title="Share this business card"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arrow" d="M12 1 6.5 6.5 8 8l3-3v11h2V5l3 3 1.5-1.5ZM4 10v12h16V10h-5v2h3v8H6v-8h3v-2Z"/><path class="check" d="M9.5 19.5 2.5 12.5l2.6-2.6 4.4 4.4 9.4-9.4 2.6 2.6Z"/></svg></button>
+</div>
+</section>
+<div class="notes">
+<p id="shared" role="status"></p>
+<p id="elsewhere" hidden>To keep it in Apple Wallet, open this page on your iPhone.</p>
+</div>
+</main>
+<footer>
+<div class="ruler" aria-hidden="true"><span>1 TBSP</span><span>2 TBSP</span><span>3 TBSP</span><span>4 TBSP</span><span>5 TBSP</span><span>6 TBSP</span><span>7 TBSP</span></div>
+<nav aria-label="Links">
+<a href="https://github.com/mostlybirds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.04c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/joncripe/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.5 8.2V20h3.3V9.2H4.5Zm1.65-5.4a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM10 9.2V20h3.3v-5.6c0-1.5.6-2.4 1.9-2.4 1.2 0 1.6.9 1.6 2.4V20H20v-6.6c0-2.9-1.5-4.4-3.8-4.4-1.5 0-2.4.7-2.9 1.6V9.2H10Z"/></svg>LinkedIn</a>
+</nav>
+</footer>
+<script>
+// The pass is signed by hand and Apple's badge is downloaded by hand, so only offer the pass once both are published.
+Promise.all(['/card/mostlybirds.pkpass', '/card/add-to-apple-wallet.svg'].map((file) => fetch(file, { method: 'HEAD' }))).then((responses) => {
+  if (!responses.every((response) => response.ok)) return;
+  const apple = /iPhone|iPad|Macintosh/.test(navigator.userAgent);
+  document.getElementById(apple ? 'wallet' : 'elsewhere').hidden = false;
+});
+
+// Phones open their share sheet with a picture of the card and its link. Elsewhere the link is copied.
+// The picture loads early, because Safari only opens the sheet straight after a tap.
+let picture;
+fetch('/card/business-card.png').then(async (response) => {
+  if (response.ok) picture = new File([await response.blob()], 'jon-cripe-business-card.png', { type: 'image/png' });
+}).catch(() => {});
+document.getElementById('share').addEventListener('click', async (event) => {
+  const button = event.currentTarget;
+  const status = document.getElementById('shared');
+  const url = 'https://mostlybirds.dev/card/';
+  if (navigator.share) {
+    // Closing the share sheet rejects, which needs no message.
+    const details = { title: 'Jon Cripe’s business card', url };
+    const withPicture = { ...details, files: [picture] };
+    await navigator.share(picture && navigator.canShare?.(withPicture) ? withPicture : details).catch(() => {});
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    button.classList.add('done');
+    status.textContent = 'Link copied.';
+  } catch {
+    status.textContent = `Copy this link to share it: ${url}`;
+    return;
+  }
+  setTimeout(() => {
+    button.classList.remove('done');
+    status.textContent = '';
+  }, 2000);
+});
+</script>
+<script src="/card/deck.js"></script>
 </body>
 </html>
