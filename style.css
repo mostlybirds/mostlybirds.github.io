@@ -1,0 +1,124 @@
+:root { --butter: #fff0b8; --ink: #2f62b0; --pat: #ffe795; --spoon: min(5rem, 20vw); }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--butter); color: var(--ink); font-family: Arial, Helvetica, sans-serif; text-align: center; }
+main { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 1.5rem 1.25rem .75rem; }
+.lockup { margin: auto 0; display: flex; flex-direction: column; align-items: center; }
+h1 { margin: 0; line-height: .95; text-transform: uppercase; }
+h1 span { display: block; }
+/* The indent balances the letter spacing after the last letter. */
+h1 span:first-child { font-size: clamp(1.4rem, 7vw, 2rem); letter-spacing: .35em; text-indent: .35em; }
+h1 span:last-child { font-size: clamp(4.5rem, 25vw, 7rem); }
+p { margin: 0; font-size: 1.125rem; }
+.tagline { font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+/* As on the banner: the tablespoon ruler runs along the top of a blue band. */
+footer { background: var(--ink); color: var(--butter); font-weight: 700; letter-spacing: .05em; padding-bottom: 1.25rem; }
+.ruler { display: flex; justify-content: center; overflow: hidden; padding-top: 1.45rem; font-size: .62rem; background: linear-gradient(90deg, transparent calc(var(--spoon) / 2 - 2px), var(--butter) 0 calc(var(--spoon) / 2 + 2px), transparent 0) center top / var(--spoon) 1.25rem repeat-x, linear-gradient(90deg, var(--butter) 0 2px, transparent 0 calc(100% - 2px), var(--butter) 0) center top / var(--spoon) .7rem repeat-x; }
+.ruler span { flex: none; width: var(--spoon); }
+@media (max-width: 35rem) { .ruler span:nth-child(n+6) { display: none; } }
+nav { display: flex; width: min(100% - 1.5rem, 14rem); margin: 1.25rem auto 0; }
+nav svg { width: 2.25rem; height: 2.25rem; fill: currentColor; }
+.weight { font-size: .75rem; font-weight: 700; letter-spacing: .05em; }
+nav a { display: flex; flex: 1; min-width: 0; flex-direction: column; align-items: center; gap: .35rem; padding: .5rem 0; border-radius: .5rem; color: var(--butter); font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; }
+nav a:hover { background: var(--butter); color: var(--ink); }
+a { color: inherit; }
+a:focus-visible, .square:focus-visible, .choices .pat:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+nav a:focus-visible { outline-color: var(--butter); outline-offset: 0; }
+[hidden] { display: none !important; }
+.bird { display: block; width: 8rem; margin-top: .75rem; }
+
+/* Buttons are sticks of butter, with the spoon marks along the top. The wrapped one still has its blue paper on. */
+.stick { display: flex; flex-direction: column; gap: .8rem; width: 16rem; }
+.pat { --face: #ffdc73; --mark: var(--ink); display: flex; align-items: center; justify-content: center; min-height: 3.75rem; padding: .5rem 1.1rem; border-radius: .5rem; background: linear-gradient(90deg, transparent calc(50% - 1px), var(--mark) 0 calc(50% + 1px), transparent 0) 0 0 / 1.5rem .45rem space no-repeat, var(--face); color: var(--mark); font-size: 1.125rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; }
+.wrapped { --face: var(--ink); --mark: var(--butter); }
+/* Phones would keep the hover colors after a tap. */
+@media (hover: hover) { .pat:hover { --face: var(--ink); --mark: var(--butter); } .wrapped:hover { --face: #ffdc73; --mark: var(--ink); } }
+.stick svg { flex: none; width: 2.1rem; fill: currentColor; }
+.gap > * { stroke: var(--face); stroke-width: 1.6; paint-order: stroke; }
+.cut { fill: var(--face); }
+.line { fill: none; stroke: var(--face); stroke-width: 1.4; stroke-linecap: round; }
+.pat:has(svg) { justify-content: flex-start; gap: .8rem; padding-left: 2.6rem; }
+.lockup .stick { margin-top: 2rem; margin-bottom: 1.5rem; }
+
+/* Inner pages */
+.home { display: inline-flex; align-items: center; gap: .4rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; }
+.home:hover { text-decoration: underline; text-underline-offset: .2em; }
+.home img { width: 2.75rem; }
+.title { margin: 1.5rem 0 .5rem; font-size: clamp(1.75rem, 10vw, 4rem); }
+
+/* Portfolio: each project is a wrapped stick, seen from the front. */
+/* Cards link here, so point out the project they came from. */
+.bars li { scroll-margin-top: 2rem; }
+.bar:target { outline: 5px solid #ffc93c; outline-offset: 5px; }
+.bars { display: grid; gap: 2rem; width: 100%; max-width: 44rem; margin: 2rem 0 3rem; padding: 0; list-style: none; text-align: left; }
+.bar { display: flex; overflow: hidden; border: .3rem solid var(--ink); border-radius: .5rem; background: var(--ink); color: var(--butter); text-decoration: none; }
+.bar img { flex: none; align-self: flex-start; width: 38%; max-width: 13rem; }
+.label { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: .5rem; padding: 1.25rem; line-height: 1.35; }
+.label h2 { margin: 0; font-size: clamp(1.5rem, 7vw, 3rem); line-height: 1; text-transform: uppercase; }
+.label p { margin-bottom: .25rem; font-size: 1rem; }
+.label a { display: flex; align-items: center; gap: .75rem; padding: .2rem 0; font-size: .875rem; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.label a:hover span { text-decoration: underline; text-underline-offset: .2em; }
+.label a:focus-visible { outline-color: var(--butter); }
+.label a svg { flex: none; width: 1.75rem; fill: currentColor; }
+.label small { display: block; font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; }
+@media (max-width: 35rem) { .bar { flex-direction: column; } .bar img { width: 100%; max-width: none; aspect-ratio: 5 / 3; object-fit: contain; object-position: bottom; background: linear-gradient(var(--butter) 75%, var(--ink) 0); } .label h2 { font-size: 2.25rem; } }
+
+/* The deck. Its script places the cards. They are drawn at full size and scaled down on the table, so an open card stays sharp. */
+#smear { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.home, .title, #hint, .save, .notes, footer { position: relative; }
+#deck { --wide: min(14rem, 56vw); position: relative; z-index: 1; width: 100%; max-width: 40rem; height: calc(var(--wide) * 1.48); margin: .75rem 0 1.5rem; }
+/* Five small spots for drawn cards. */
+#tray { display: flex; justify-content: center; gap: calc(var(--wide) * .06); }
+#tray i { width: calc(var(--wide) * .24); height: calc(var(--wide) * .384); border: 2px dashed #2f62b059; border-radius: .3rem; }
+#deck.open { z-index: 30; }
+.card { display: block; text-decoration: none; position: absolute; top: 0; left: 50%; width: calc(var(--wide) * 1.3); height: calc(var(--wide) * 2.08); margin: calc(var(--wide) * -1.04) 0 0 calc(var(--wide) * -.65); padding: 0; border: 0; background: none; color: var(--ink); font: 700 1.3rem Arial, Helvetica, sans-serif; perspective: 60rem; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.card:active { cursor: grabbing; }
+.card:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; border-radius: 1rem; }
+.turn { display: block; width: 100%; height: 100%; transform-style: preserve-3d; }
+.face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 1.1em .9em; border-radius: .9em; background: var(--butter); box-shadow: inset 0 0 0 .4em var(--pat), inset 0 0 0 .55em var(--ink), 0 .3em 1em #1f457f55; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.number { letter-spacing: .15em; }
+/* The picture takes the spare room, so the title sits right on top of the name. */
+.front img { flex: 1; min-height: 0; width: 94%; }
+.plate { align-self: stretch; margin: 0 -.35em; padding: .45em 0; background: var(--ink); color: var(--butter); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+/* The bottom padding matches the card's border, so the name centers between the border and the title. */
+.front { padding-bottom: .55em; }
+.who { display: flex; flex-direction: column; align-items: center; justify-content: center; flex: none; height: 17%; font-size: .9em; line-height: 1.25; }
+.who small { display: block; font-size: .83em; }
+.back { justify-content: center; transform: rotateY(180deg); background: radial-gradient(circle, var(--butter) 0 34%, transparent 0), repeating-conic-gradient(var(--ink) 0 7.5deg, var(--pat) 0 15deg); }
+.back img { width: 50%; }
+
+/* The empty spot where the deck was. */
+#shuffle { position: absolute; top: calc(var(--wide) * .54); left: 50%; width: calc(var(--wide) * .54); height: calc(var(--wide) * .864); margin-left: calc(var(--wide) * -.27); padding: 0; border: 3px dashed var(--ink); border-radius: .5rem; background: none; color: var(--ink); font: 700 .8rem Arial, Helvetica, sans-serif; text-transform: uppercase; cursor: pointer; }
+#shuffle:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+@media (hover: hover) { #shuffle:hover { background: var(--ink); color: var(--butter); } }
+
+/* An open card floats over the page, so nothing underneath moves. */
+#shade { position: fixed; inset: 0; z-index: 15; background: #fff0b8f2; opacity: 0; visibility: hidden; touch-action: none; transition: opacity .25s, visibility .25s; }
+#reading { position: fixed; left: 50%; z-index: 21; width: min(22rem, 100% - 2rem); transform: translateX(-50%); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
+.open #shade, .open #reading { opacity: 1; visibility: visible; }
+@media (prefers-reduced-motion: reduce) { #shade, #reading { transition: none; } }
+#meaning { font-weight: 700; line-height: 1.35; text-wrap: balance; }
+.choices { display: flex; justify-content: center; gap: .6rem; margin-top: 1rem; }
+.choices .pat { min-height: 3.25rem; border: 0; font: 700 1rem Arial, Helvetica, sans-serif; cursor: pointer; }
+
+/* The frame says what the Wallet button is for, so nobody takes it for a payment. */
+.save { display: flex; min-width: 16rem; flex-direction: column; align-items: center; padding: 1.4rem .9rem .9rem; border: 3px solid var(--ink); border-radius: .75rem; background: var(--butter); }
+.save h2 { position: absolute; top: 0; left: 50%; margin: 0; padding: 0 .6rem; transform: translate(-50%, -55%); background: var(--butter); font-size: 1.25rem; line-height: 1; text-transform: uppercase; white-space: nowrap; }
+.notes { display: flex; flex-direction: column; gap: .75rem; max-width: 24rem; margin: 1rem 0 2rem; line-height: 1.45; text-wrap: balance; }
+.notes p { font-size: 1rem; }
+#wallet { display: flex; flex-direction: column; align-items: center; gap: .4rem; }
+#wallet svg { width: 5rem; fill: var(--ink); }
+.trail { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1 5; }
+.diver { animation: dive 1.6s ease-in-out infinite; }
+@keyframes dive { 50% { transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) { .diver { animation: none; } }
+#wallet img { display: block; height: var(--tall); }
+/* Email and share sit either side of the Wallet button, as squares of the same height. */
+.actions { --tall: min(3.25rem, 13vw); display: flex; align-items: flex-end; justify-content: center; gap: .6rem; }
+.square { display: flex; align-items: center; justify-content: center; width: var(--tall); height: var(--tall); padding: 0; border: 3px solid var(--ink); border-radius: .5rem; background: var(--ink); color: var(--butter); cursor: pointer; }
+/* Phones would keep the hover colors after a tap. */
+@media (hover: hover) { .square:hover { background: var(--butter); color: var(--ink); } }
+.square svg { width: 65%; fill: currentColor; }
+.check, .done .arrow { display: none; }
+.done .check { display: inline; }
+/* Kept on the page while empty, so screen readers announce the text when it appears. */
+#shared:empty { margin-bottom: -.75rem; }

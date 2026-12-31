@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <title>A knight's helmet over a crossed axe and sword, on a blue shield and a butter wrapper</title>
+  <path d="M0 0H120V120H0Z" fill="#fff0b8" />
+  <g transform="translate(10.8 8) scale(.82)">
+  <g transform="translate(24 2) scale(.15)">
+    <path d="M30 30H450V280C450 412 356 494 240 536C124 494 30 412 30 280Z" fill="#2f62b0" stroke="#2f62b0" stroke-width="28" stroke-linejoin="round" />
+    <g transform="translate(240 240) scale(.47) translate(-512 -506)" fill="#fff0b8">
+      <g transform="rotate(45 512 500)">
+        <rect x="484" y="20" width="56" height="950" rx="22" />
+        <path d="M462 115H552Q630 105 680 40Q750 195 680 350Q630 285 552 275H462Z" />
+      </g>
+      <g transform="rotate(-45 512 500)">
+        <path d="M512 10 464 90V750H560V90Z" />
+        <rect x="402" y="735" width="220" height="54" rx="22" />
+        <rect x="486" y="785" width="52" height="110" />
+        <circle cx="512" cy="922" r="46" />
+      </g>
+      <g transform="translate(512 512) scale(.74) translate(-512 -530)">
+        <path d="M512 158C590 200 700 262 728 372Q746 420 746 480V640L712 690V790Q640 850 512 896Q384 850 312 790V690L278 640V480Q278 420 296 372C324 262 434 200 512 158Z" stroke="#2f62b0" stroke-width="80" stroke-linejoin="round" paint-order="stroke" />
+        <g fill="#2f62b0">
+          <path d="M318 440 488 424V498L322 514ZM706 440 536 424V498L702 514Z" />
+          <path d="M498 540H526V850H498Z" />
+          <circle cx="440" cy="600" r="24" /><circle cx="365" cy="600" r="24" /><circle cx="584" cy="600" r="24" /><circle cx="659" cy="600" r="24" />
+          <circle cx="440" cy="690" r="24" /><circle cx="365" cy="690" r="24" /><circle cx="584" cy="690" r="24" /><circle cx="659" cy="690" r="24" />
+        </g>
+      </g>
+    </g>
+  </g>
+  </g>
+  <path d="M0 90H120V120H0Z" fill="#2f62b0" />
+  <path d="M12 90v7M24 90v13M36 90v7M48 90v13M60 90v7M72 90v13M84 90v7M96 90v13M108 90v7" stroke="#fff0b8" stroke-width="3" />
+</svg>
