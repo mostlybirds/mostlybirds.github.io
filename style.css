@@ -100,18 +100,19 @@ nav a:focus-visible { outline-color: var(--butter); outline-offset: 0; }
 .choices { display: flex; justify-content: center; gap: .6rem; margin-top: 1rem; }
 .choices .pat { min-height: 3.25rem; border: 0; font: 700 1rem Arial, Helvetica, sans-serif; cursor: pointer; }
 
-/* The frame says what the Wallet button is for, so nobody takes it for a payment. */
 .save { display: flex; min-width: 16rem; flex-direction: column; align-items: center; padding: 1.4rem .9rem .9rem; border: 3px solid var(--ink); border-radius: .75rem; background: var(--butter); }
 .save h2 { position: absolute; top: 0; left: 50%; margin: 0; padding: 0 .6rem; transform: translate(-50%, -55%); background: var(--butter); font-size: 1.25rem; line-height: 1; text-transform: uppercase; white-space: nowrap; }
 .notes { display: flex; flex-direction: column; gap: .75rem; max-width: 24rem; margin: 1rem 0 2rem; line-height: 1.45; text-wrap: balance; }
 .notes p { font-size: 1rem; }
-#wallet { display: flex; flex-direction: column; align-items: center; gap: .4rem; }
-#wallet svg { width: 5rem; fill: var(--ink); }
+/* The bird dives at the frame. Its beak is right of the middle of the picture, so the margin centers it. */
+#swoop { position: relative; width: 5rem; margin: .5rem 1.125rem 1.1rem 0; fill: var(--ink); }
 .trail { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1 5; }
 .diver { animation: dive 1.6s ease-in-out infinite; }
 @keyframes dive { 50% { transform: translateY(-4px); } }
 @media (prefers-reduced-motion: reduce) { .diver { animation: none; } }
-#wallet img { display: block; height: var(--tall); }
+/* Says what the Wallet button is for, so nobody takes it for a payment. Half the size of the frame's title. */
+#wallet { color: var(--ink); font-size: .625rem; font-weight: 700; line-height: 1; text-align: center; text-decoration: none; text-transform: uppercase; }
+#wallet img { display: block; height: var(--tall); margin-top: .35rem; }
 /* Email and share sit either side of the Wallet button, as squares of the same height. */
 .actions { --tall: min(3.25rem, 13vw); display: flex; align-items: flex-end; justify-content: center; gap: .6rem; }
 .square { display: flex; align-items: center; justify-content: center; width: var(--tall); height: var(--tall); padding: 0; border: 3px solid var(--ink); border-radius: .5rem; background: var(--ink); color: var(--butter); cursor: pointer; }
