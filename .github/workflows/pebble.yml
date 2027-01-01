@@ -16,4 +16,4 @@ jobs:
     name: pebble
     permissions:
       contents: read
-    uses: mostlybirds/pebble/.github/workflows/check.yml@9623eef2b11a6d214b8c0951cb5b1b76a01b1825
+    uses: mostlybirds/pebble/.github/workflows/check.yml@29d0f6925901a7593e2999aac47a56073e58c7a2 # v1.0.0
